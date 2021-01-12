@@ -1,1 +1,0 @@
-Guide to using the new lists coming soon
